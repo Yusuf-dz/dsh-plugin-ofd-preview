@@ -1,0 +1,3 @@
+- insert:
+    - id: ofd-preview
+      name: '@local/ofd-preview'
