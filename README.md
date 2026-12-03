@@ -2,6 +2,8 @@
 
 点击会话中**生成或上传**的 `.ofd` 文档，直接在右侧面板渲染预览——无需打开外部程序。
 
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
 ## 功能
 
 - 打开任意 `.ofd` 文件时，文档预览系统把 `.ofd` 扩展名交给本插件，在右侧面板用 ofd-lzy 渲染。
@@ -12,9 +14,19 @@
 
 ## 安装
 
-1. 打开 DSH → **Plugins → Add plugin** → 选择本目录 `dsh-plugin-ofd-preview`。
-2. 该包是 bundle（`dsh.bundle.patch` 指向 `cordis.patch.yml`），添加后会自动展开 `@local/ofd-preview` 单条目。
-3. 安装后无需重启。在会话里上传/生成一个 `.ofd` 文件，点击文件卡片即可在右侧面板预览。
+已发布 NPM 包，可通过 DSH CLI 一键安装（会出现在 DSH 插件中心）：
+
+```
+dsh plugin --profile web add dsh-plugin-ofd-preview
+```
+
+也可直接通过 GitHub 源码安装：
+
+```
+dsh plugin --profile web add github:Yusuf-dz/dsh-plugin-ofd-preview
+```
+
+本地开发时，可在 DSH → **Plugins → Add plugin** 中选择本目录 `dsh-plugin-ofd-preview`；该包是 bundle（`dsh.bundle.patch` 指向 `cordis.patch.yml`），添加后会自动展开 `@local/ofd-preview` 单条目。安装后无需重启，在会话里上传/生成一个 `.ofd` 文件，点击文件卡片即可在右侧面板预览。
 
 > 本插件只注册 `.ofd` 渲染器，不改变其它类型文件的预览行为。若某 `.ofd` 仍以文本/下载方式打开，请确认插件已激活（Plugins 列表中为启用状态）。
 

@@ -1,7 +1,23 @@
 {
   "name": "dsh-plugin-ofd-preview",
   "version": "0.1.0",
-  "private": true,
+  "description": "Preview OFD documents in the sidebar: click a generated/uploaded .ofd file to render it with ofd-lzy.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yusuf-dz/dsh-plugin-ofd-preview.git"
+  },
+  "homepage": "https://github.com/Yusuf-dz/dsh-plugin-ofd-preview#readme",
+  "bugs": {
+    "url": "https://github.com/Yusuf-dz/dsh-plugin-ofd-preview/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "ofd",
+    "ofd-preview",
+    "document-preview"
+  ],
   "type": "module",
   "description": "Preview OFD documents in the sidebar: click a generated/uploaded .ofd file to render it with ofd-lzy.",
   "exports": {
@@ -20,6 +36,9 @@
     "icon.jpg",
     "README.md"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"

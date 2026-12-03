@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "OFD Preview",
-    "description": "Click any generated or uploaded .ofd file in a session to preview it in the right sidebar: paging, zoom, fit, search, rotate and print, with pinch-zoom and one-finger pan on touch devices. Installs without restart."
+    "description": "Click any generated or uploaded .ofd file in a session to preview it in the right sidebar: paging, zoom, fit, search and rotate, with pinch-zoom and one-finger pan on touch devices. Installs without restart."
   }
 }
